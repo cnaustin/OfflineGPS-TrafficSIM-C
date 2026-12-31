@@ -1,6 +1,6 @@
 ﻿# OfflineGPS-TrafficSIM-C
 
-A lightweight **Windows C17 + SDL2** offline GPS tracker, NMEA 0183 serial receiver, and route simulator. Renders offline SQLite `.mbtiles` street maps, GPX 1.1 route overlays, a live 2,048-point breadcrumb trail, and a real-time telemetry HUD in a `720?720` desktop window with zero internet dependency.
+A lightweight **Windows C17 + SDL2** offline GPS tracker, NMEA 0183 serial receiver, and route simulator. Renders offline SQLite `.mbtiles` street maps, GPX 1.1 route overlays, a live 2,048-point breadcrumb trail, and a real-time telemetry HUD in a `720x720` desktop window with zero internet dependency.
 
 ## Screenshots
 
@@ -26,30 +26,32 @@ A lightweight **Windows C17 + SDL2** offline GPS tracker, NMEA 0183 serial recei
 
 ## Features
 
-* **100% Offline Map Rendering:** Reads `256?256` PNG/JPEG tiles directly from an SQLite `data/map.mbtiles` database using an in-memory SDL2 texture cache.
+* **100% Offline Map Rendering:** Reads `256x256` PNG/JPEG tiles directly from an SQLite `data/map.mbtiles` database using an in-memory SDL2 texture cache.
 * **Dual Telemetry Modes:**
-  * **Built-In Route Simulator:** Runs a smooth 10 Hz circular route centered on Phoenix, AZ (`33.448400? N, 112.074000? W`) when no serial port is specified.
+  * **Built-In Route Simulator:** Runs a smooth 10 Hz circular route centered on Phoenix, AZ (`33.448400 N, 112.074000 W`) when no serial port is specified.
   * **Live NMEA 0183 USB GPS Receiver:** Parses `$GPRMC`/`$GNRMC` and `$GPGGA`/`$GNGGA` sentences at `9600` baud over a Windows `COM` port (`--port COM3`).
 * **GPX 1.1 Course Overlay:** Loads `<trkpt>` and `<rtept>` waypoints from `data/route.gpx` and draws an orange course polyline beneath your blue live breadcrumb trail.
-* **Desktop Navigation UI (`720?720`):** Top `720?580` moving-map viewport with clickable `+`/`-` zoom buttons (`Z4`?`Z18`) and a bottom `140px` high-contrast HUD displaying coordinates, fix status, satellite count, speed (MPH), zoom level, and local date/time.
+* **Desktop Navigation UI (`720x720`):** Top `720x580` moving-map viewport with clickable `+`/`-` zoom buttons (`Z4`?`Z18`) and a bottom `140px` high-contrast HUD displaying coordinates, fix status, satellite count, speed (MPH), zoom level, and local date/time.
 
 ## Project Structure
 
 ```text
 Offline GPS TrackerSim in C/
-??? inc/
-?   ??? gps.h           # NMEA 0183 parser & route simulator declarations
-?   ??? gpx.h           # GPX 1.1 XML route loader declarations
-?   ??? map_tiles.h     # SQLite .mbtiles texture cache & renderer declarations
-??? src/
-?   ??? main.c          # 720x720 SDL2 main loop, input handling, and HUD rendering
-?   ??? gps.c           # Windows COM port I/O, NMEA sentence parsing, and simulator math
-?   ??? gpx.c           # Lightweight GPX trackpoint/routepoint parser
-?   ??? map_tiles.c     # Web Mercator projection, TMS Y-flip, and tile blitting
-??? data/
-?   ??? map.mbtiles     # Offline SQLite map tile database (gitignored)
-?   ??? route.gpx       # Default GPX course overlay
-??? images/             # Application screenshots
++-- inc/
+|   +-- gps.h           # NMEA 0183 parser & route simulator declarations
+|   +-- gpx.h           # GPX 1.1 XML route loader declarations
+|   \-- map_tiles.h     # SQLite .mbtiles texture cache & renderer declarations
++-- src/
+|   +-- main.c          # 720x720 SDL2 main loop, input handling, and HUD rendering
+|   +-- gps.c           # Windows COM port I/O, NMEA sentence parsing, and simulator math
+|   +-- gpx.c           # Lightweight GPX trackpoint/routepoint parser
+|   \-- map_tiles.c     # Web Mercator projection, TMS Y-flip, and tile blitting
++-- tools/              # Offline map tile fetcher and helper utilities
++-- data/
+|   +-- map.mbtiles     # Offline SQLite map tile database (gitignored)
+|   \-- route.gpx       # Default GPX course overlay
++-- images/             # Application screenshots
+\-- Makefile            # MSYS2 / GCC build configuration
 ```
 
 ## Build & Run (Windows - MSYS2 UCRT64)
