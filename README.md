@@ -31,7 +31,7 @@ A lightweight **Windows C17 + SDL2** offline GPS tracker, NMEA 0183 serial recei
   * **Built-In Route Simulator:** Runs a smooth 10 Hz circular route centered on Phoenix, AZ (`33.448400 N, 112.074000 W`) when no serial port is specified.
   * **Live NMEA 0183 USB GPS Receiver:** Parses `$GPRMC`/`$GNRMC` and `$GPGGA`/`$GNGGA` sentences at `9600` baud over a Windows `COM` port (`--port COM3`).
 * **GPX 1.1 Course Overlay:** Loads `<trkpt>` and `<rtept>` waypoints from `data/route.gpx` and draws an orange course polyline beneath your blue live breadcrumb trail.
-* **Desktop Navigation UI (`720x720`):** Top `720x580` moving-map viewport with clickable `+`/`-` zoom buttons (`Z4`?`Z18`) and a bottom `140px` high-contrast HUD displaying coordinates, fix status, satellite count, speed (MPH), zoom level, and local date/time.
+* **Desktop Navigation UI (`720x720`):** Top `720x580` moving-map viewport with clickable `+`/`-` zoom buttons (`Z4-Z18`) and a bottom `140px` high-contrast HUD displaying coordinates, fix status, satellite count, speed (MPH), zoom level, and local date/time.
 
 ## Project Structure
 
