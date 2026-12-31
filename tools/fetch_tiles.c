@@ -1,4 +1,4 @@
-﻿/**
+/**
  * <summary>
  * Populates data/map.mbtiles with global world tiles (Z2-Z5), US regional tiles
  * (Z6-Z7), Arizona statewide tiles (Z8-Z10), and Metro Phoenix streets (Z11-Z15).
@@ -148,5 +148,7 @@ int main(void) {
     printf("\nDone! Added %d new tiles (%d already cached) in data/map.mbtiles\n", downloaded, skippedCount);
     InternetCloseHandle(hInet);
     sqlite3_close(db);
+    printf("\nPress Enter to exit...");
+    getchar();
     return 0;
 }

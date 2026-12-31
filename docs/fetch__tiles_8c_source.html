@@ -262,8 +262,10 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('fetch__tiles_8
 <div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span>    printf(<span class="stringliteral">&quot;\nDone! Added %d new tiles (%d already cached) in data/map.mbtiles\n&quot;</span>, downloaded, skippedCount);</div>
 <div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span>    InternetCloseHandle(hInet);</div>
 <div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span>    sqlite3_close(<a class="code hl_variable" href="map__tiles_8c.html#ad6e663497d2c934364b3bcf07496b30b">db</a>);</div>
-<div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span>    <span class="keywordflow">return</span> 0;</div>
-<div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span>}</div>
+<div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span>    printf(<span class="stringliteral">&quot;\nPress Enter to exit...&quot;</span>);</div>
+<div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span>    getchar();</div>
+<div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span>    <span class="keywordflow">return</span> 0;</div>
+<div class="line"><a id="l00154" name="l00154"></a><span class="lineno">  154</span>}</div>
 </div>
 <div class="ttc" id="afetch__tiles_8c_html_a0b414b5bce2c7b0bd9e46a81b80042de"><div class="ttname"><a href="fetch__tiles_8c.html#a0b414b5bce2c7b0bd9e46a81b80042de">lat_to_y</a></div><div class="ttdeci">static int lat_to_y(double lat, int z)</div><div class="ttdoc">Converts latitude in degrees to clamped XYZ tile Y index.</div><div class="ttdef"><b>Definition</b> <a href="#l00028">fetch_tiles.c:28</a></div></div>
 <div class="ttc" id="afetch__tiles_8c_html_a1518b2a2f3069101de671878a043a68f"><div class="ttname"><a href="fetch__tiles_8c.html#a1518b2a2f3069101de671878a043a68f">fetch_and_store</a></div><div class="ttdeci">static bool fetch_and_store(HINTERNET hInet, sqlite3 *db, int z, int x, int y, bool *skipped)</div><div class="ttdoc">Downloads one ArcGIS World Street Map tile and stores it in MBTiles.</div><div class="ttdef"><b>Definition</b> <a href="#l00053">fetch_tiles.c:53</a></div></div>
