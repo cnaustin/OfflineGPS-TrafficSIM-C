@@ -1,5 +1,7 @@
 ﻿# OfflineGPS-TrafficSIM-C
 
+![Release](https://shields.io) ![Language](https://shields.io) ![Platform](https://shields.io)
+
 A lightweight **Windows C17 + SDL2** offline GPS tracker, NMEA 0183 serial receiver, and route simulator. Renders offline SQLite `.mbtiles` street maps, GPX 1.1 route overlays, a live 2,048-point breadcrumb trail, and a real-time telemetry HUD in a `720x720` desktop window with zero internet dependency.
 
 ## Screenshots
