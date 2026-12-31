@@ -5,6 +5,7 @@ HTML_OUTPUT            = .
 GENERATE_HTML          = YES
 GENERATE_LATEX         = NO
 INPUT                  = inc src tools README.md
+IMAGE_PATH             = images
 USE_MDFILE_AS_MAINPAGE = README.md
 FILE_PATTERNS          = *.h *.c *.md
 RECURSIVE              = YES
