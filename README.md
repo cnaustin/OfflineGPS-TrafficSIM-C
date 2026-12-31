@@ -1,6 +1,6 @@
 ﻿# OfflineGPS-TrafficSIM-C
 
-[![Release](https://img.shields.io/badge/release-v1.0.0-blue)](https://github.com/cnaustin/OfflineGPS-TrafficSIM-C/releases/tag/v1.0.0) [![Language](https://img.shields.io/badge/C-C17%20%2B%20SDL2-00599C)](https://cnaustin.github.io/OfflineGPS-TrafficSIM-C/) ![Platform](https://img.shields.io/badge/platform-Windows-0078D6)
+[![Release](https://img.shields.io/badge/release-v1.0.0-blue)](https://github.com/cnaustin/OfflineGPS-TrafficSIM-C/releases/tag/v1.0.0) [![Language](https://img.shields.io/badge/C-C17%20%2B%20SDL2-00599C)](https://cnaustin.github.io/OfflineGPS-TrafficSIM-C/) [![Platform](https://img.shields.io/badge/platform-Windows-0078D6)](https://github.com/cnaustin/OfflineGPS-TrafficSIM-C#build--run-windows)
 
 A lightweight **Windows C17 + SDL2** offline GPS tracker, NMEA 0183 serial receiver, and route simulator. Renders offline SQLite `.mbtiles` street maps, GPX 1.1 route overlays, a live 2,048-point breadcrumb trail, and a real-time telemetry HUD in a `720x720` desktop window with zero internet dependency.
 
