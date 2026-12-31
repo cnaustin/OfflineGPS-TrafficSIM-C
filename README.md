@@ -6,10 +6,6 @@ A lightweight **Windows C17 + SDL2** offline GPS tracker, NMEA 0183 serial recei
 
 ## Screenshots
 
-### image 1
-
-![image 1](images/image_1.png)
-
 ### image 2
 
 ![image 2](images/image_2.png)
