@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['trafficsim_20c_0',['OfflineGPS-TrafficSIM-C',['../index.html',1,'']]]
+  ['ucrt64_0',['Option 2: Build from Source (MSYS2 UCRT64)',['../index.html#autotoc_md10',1,'']]]
 ];

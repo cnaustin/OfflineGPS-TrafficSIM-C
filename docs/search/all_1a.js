@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['y_0',['y',['../struct_cached_tile.html#ac56a7f16c801555395ec0320487a1fbd',1,'CachedTile']]]
+  ['zip_20recommended_0',['Option 1: Download &amp;amp; Run Prebuilt Windows ZIP (Recommended)',['../index.html#autotoc_md9',1,'']]],
+  ['zoom_1',['zoom',['../struct_cached_tile.html#a87bc02cca514d6a0458dd9b79973980e',1,'CachedTile']]]
 ];

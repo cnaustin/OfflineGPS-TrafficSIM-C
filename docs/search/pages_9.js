@@ -1,5 +1,7 @@
 var searchData=
 [
-  ['features_0',['Features',['../index.html#autotoc_md6',1,'']]],
-  ['from_20source_20msys2_20ucrt64_1',['Option 2: Build from Source (MSYS2 UCRT64)',['../index.html#autotoc_md10',1,'']]]
+  ['image_201_0',['image 1',['../index.html#autotoc_md2',1,'']]],
+  ['image_202_1',['image 2',['../index.html#autotoc_md3',1,'']]],
+  ['image_203_2',['image 3',['../index.html#autotoc_md4',1,'']]],
+  ['image_204_3',['image 4',['../index.html#autotoc_md5',1,'']]]
 ];

@@ -1,7 +1,6 @@
 var searchData=
 [
-  ['tex_0',['tex',['../struct_cached_tile.html#afa236a23ccec95fbe4accc72f5bc6874',1,'CachedTile']]],
-  ['tile_5fcache_5fsize_1',['TILE_CACHE_SIZE',['../map__tiles_8c.html#adea9be31f2bc6c5d990025155629a36d',1,'map_tiles.c']]],
-  ['tile_5fexists_2',['tile_exists',['../fetch__tiles_8c.html#a398829796354d3f00b4405851db3d115',1,'fetch_tiles.c']]],
-  ['trafficsim_20c_3',['OfflineGPS-TrafficSIM-C',['../index.html',1,'']]]
+  ['ucrt64_0',['Option 2: Build from Source (MSYS2 UCRT64)',['../index.html#autotoc_md10',1,'']]],
+  ['update_5flocal_5ftime_1',['update_local_time',['../gps_8c.html#ac0809c589d88e64b8d467a17200d119b',1,'gps.c']]],
+  ['useclock_2',['useClock',['../map__tiles_8c.html#a20dceb78e1a4cdf1ad1b42b3450ccb8a',1,'map_tiles.c']]]
 ];

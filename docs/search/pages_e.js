@@ -1,7 +1,6 @@
 var searchData=
 [
-  ['recommended_0',['Option 1: Download &amp;amp; Run Prebuilt Windows ZIP (Recommended)',['../index.html#autotoc_md9',1,'']]],
-  ['related_20projects_1',['Documentation &amp;amp; Related Projects',['../index.html#autotoc_md12',1,'']]],
-  ['run_20prebuilt_20windows_20zip_20recommended_2',['Option 1: Download &amp;amp; Run Prebuilt Windows ZIP (Recommended)',['../index.html#autotoc_md9',1,'']]],
-  ['run_20windows_3',['Build &amp;amp; Run (Windows)',['../index.html#autotoc_md8',1,'']]]
+  ['screenshots_0',['Screenshots',['../index.html#autotoc_md1',1,'']]],
+  ['source_20msys2_20ucrt64_1',['Option 2: Build from Source (MSYS2 UCRT64)',['../index.html#autotoc_md10',1,'']]],
+  ['structure_2',['Project Structure',['../index.html#autotoc_md7',1,'']]]
 ];

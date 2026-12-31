@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['documentation_20related_20projects_0',['Documentation &amp;amp; Related Projects',['../index.html#autotoc_md12',1,'']]],
-  ['download_20run_20prebuilt_20windows_20zip_20recommended_1',['Option 1: Download &amp;amp; Run Prebuilt Windows ZIP (Recommended)',['../index.html#autotoc_md9',1,'']]]
+  ['features_0',['Features',['../index.html#autotoc_md6',1,'']]],
+  ['from_20source_20msys2_20ucrt64_1',['Option 2: Build from Source (MSYS2 UCRT64)',['../index.html#autotoc_md10',1,'']]]
 ];

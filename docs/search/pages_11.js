@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['ucrt64_0',['Option 2: Build from Source (MSYS2 UCRT64)',['../index.html#autotoc_md10',1,'']]]
+  ['windows_0',['Build &amp;amp; Run (Windows)',['../index.html#autotoc_md8',1,'']]],
+  ['windows_20zip_20recommended_1',['Option 1: Download &amp;amp; Run Prebuilt Windows ZIP (Recommended)',['../index.html#autotoc_md9',1,'']]]
 ];

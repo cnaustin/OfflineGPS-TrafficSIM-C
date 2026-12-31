@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['nmea_5fto_5fdecimal_0',['nmea_to_decimal',['../gps_8c.html#a61b6ea983129fd875cf2733aa21fe4c5',1,'gps.c']]],
-  ['nmeaidx_1',['nmeaIdx',['../gps_8c.html#ac6c7580113aba9592ef4b49deefe8cd8',1,'gps.c']]],
-  ['nmealine_2',['nmeaLine',['../gps_8c.html#ab9449cf7fadcc638e28dd34439838034',1,'gps.c']]]
+  ['offlinegps_20trafficsim_20c_0',['OfflineGPS-TrafficSIM-C',['../index.html',1,'']]],
+  ['option_201_3a_20download_20run_20prebuilt_20windows_20zip_20recommended_1',['Option 1: Download &amp;amp; Run Prebuilt Windows ZIP (Recommended)',['../index.html#autotoc_md9',1,'']]],
+  ['option_202_3a_20build_20from_20source_20msys2_20ucrt64_2',['Option 2: Build from Source (MSYS2 UCRT64)',['../index.html#autotoc_md10',1,'']]]
 ];

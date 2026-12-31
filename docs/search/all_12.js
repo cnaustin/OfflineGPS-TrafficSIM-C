@@ -1,4 +1,8 @@
 var searchData=
 [
-  ['query_5ftile_5ffrom_5fdb_0',['query_tile_from_db',['../map__tiles_8c.html#a8202436a4b94528ea801015c789d29ea',1,'map_tiles.c']]]
+  ['readme_2emd_0',['README.md',['../_r_e_a_d_m_e_8md.html',1,'']]],
+  ['recommended_1',['Option 1: Download &amp;amp; Run Prebuilt Windows ZIP (Recommended)',['../index.html#autotoc_md9',1,'']]],
+  ['related_20projects_2',['Documentation &amp;amp; Related Projects',['../index.html#autotoc_md12',1,'']]],
+  ['run_20prebuilt_20windows_20zip_20recommended_3',['Option 1: Download &amp;amp; Run Prebuilt Windows ZIP (Recommended)',['../index.html#autotoc_md9',1,'']]],
+  ['run_20windows_4',['Build &amp;amp; Run (Windows)',['../index.html#autotoc_md8',1,'']]]
 ];

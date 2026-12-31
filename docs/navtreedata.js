@@ -26,10 +26,10 @@ var NAVTREE =
 [
   [ "OfflineGPS-TrafficSIM-C", "index.html", [
     [ "Screenshots", "index.html#autotoc_md1", [
-      [ "image 2", "index.html#autotoc_md2", null ],
-      [ "image 3", "index.html#autotoc_md3", null ],
-      [ "image 4", "index.html#autotoc_md4", null ],
-      [ "image 5", "index.html#autotoc_md5", null ]
+      [ "image 1", "index.html#autotoc_md2", null ],
+      [ "image 2", "index.html#autotoc_md3", null ],
+      [ "image 3", "index.html#autotoc_md4", null ],
+      [ "image 4", "index.html#autotoc_md5", null ]
     ] ],
     [ "Features", "index.html#autotoc_md6", null ],
     [ "Project Structure", "index.html#autotoc_md7", null ],

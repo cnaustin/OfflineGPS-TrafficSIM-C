@@ -1,4 +1,7 @@
 var searchData=
 [
-  ['valid_0',['valid',['../struct_cached_tile.html#ad394bf4d82ccd9d8a9aaa6902ed6d43a',1,'CachedTile']]]
+  ['window_5fheight_0',['WINDOW_HEIGHT',['../main_8c.html#a5473cf64fa979b48335079c99532e243',1,'main.c']]],
+  ['window_5fwidth_1',['WINDOW_WIDTH',['../main_8c.html#a498d9f026138406895e9a34b504ac6a6',1,'main.c']]],
+  ['windows_2',['Build &amp;amp; Run (Windows)',['../index.html#autotoc_md8',1,'']]],
+  ['windows_20zip_20recommended_3',['Option 1: Download &amp;amp; Run Prebuilt Windows ZIP (Recommended)',['../index.html#autotoc_md9',1,'']]]
 ];
