@@ -11,5 +11,5 @@ var searchData=
   ['map_5ftiles_2ec_8',['map_tiles.c',['../map__tiles_8c.html',1,'']]],
   ['map_5ftiles_2eh_9',['map_tiles.h',['../map__tiles_8h.html',1,'']]],
   ['max_5ftrail_5fpts_10',['MAX_TRAIL_PTS',['../main_8c.html#aa65494f5c6543a724013027c5f249d4d',1,'main.c']]],
-  ['msys2_20ucrt64_11',['Build &amp;amp; Run (Windows - MSYS2 UCRT64)',['../index.html#autotoc_md9',1,'']]]
+  ['msys2_20ucrt64_11',['Option 2: Build from Source (MSYS2 UCRT64)',['../index.html#autotoc_md11',1,'']]]
 ];

@@ -56,7 +56,20 @@ Offline GPS TrackerSim in C/
 \-- Makefile            # MSYS2 / GCC build configuration
 ```
 
-## Build & Run (Windows - MSYS2 UCRT64)
+## Build & Run (Windows)
+
+### Option 1: Download & Run Prebuilt Windows ZIP (Recommended)
+
+No compiler or MSYS2 installation is required?everything (`gps_tracker.exe`, SDL2/SQLite3 runtime DLLs, `data/map.mbtiles`, and `data/route.gpx`) is included in the release bundle:
+
+1. Download **`OfflineGPS-TrafficSIM-C-v1.0.0-win64.zip`** from the [v1.0.0 GitHub Release](https://github.com/cnaustin/OfflineGPS-TrafficSIM-C/releases/tag/v1.0.0).
+2. Right-click the downloaded `.zip` file, choose **Extract All...**, and open the extracted folder.
+3. Double-click **`gps_tracker.exe`** (or run `.\gps_tracker.exe --port COM3` in PowerShell for a live USB GPS dongle).
+
+> **Why does Windows show a "Windows protected your PC" (SmartScreen) warning?**  
+> Because `gps_tracker.exe` is a newly compiled open-source executable without a paid commercial Authenticode code-signing certificate, Windows Defender SmartScreen displays an *"Unknown publisher"* prompt on first launch. To run it, click **More info** and then click **Run anyway** (or right-click `gps_tracker.exe` ? **Properties** ? check **Unblock** ? **OK** before launching).
+
+### Option 2: Build from Source (MSYS2 UCRT64)
 
 1. **Install dependencies in MSYS2 UCRT64:**
    ```bash

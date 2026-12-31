@@ -34,10 +34,13 @@ var NAVTREE =
     ] ],
     [ "Features", "index.html#autotoc_md7", null ],
     [ "Project Structure", "index.html#autotoc_md8", null ],
-    [ "Build &amp; Run (Windows - MSYS2 UCRT64)", "index.html#autotoc_md9", null ],
-    [ "Controls", "index.html#autotoc_md10", null ],
-    [ "Documentation &amp; Related Projects", "index.html#autotoc_md11", null ],
-    [ "Author", "index.html#autotoc_md12", null ],
+    [ "Build &amp; Run (Windows)", "index.html#autotoc_md9", [
+      [ "Option 1: Download &amp; Run Prebuilt Windows ZIP (Recommended)", "index.html#autotoc_md10", null ],
+      [ "Option 2: Build from Source (MSYS2 UCRT64)", "index.html#autotoc_md11", null ]
+    ] ],
+    [ "Controls", "index.html#autotoc_md12", null ],
+    [ "Documentation &amp; Related Projects", "index.html#autotoc_md13", null ],
+    [ "Author", "index.html#autotoc_md14", null ],
     [ "Data Structures", "annotated.html", [
       [ "Data Structures", "annotated.html", "annotated_dup" ],
       [ "Data Structure Index", "classes.html", null ],

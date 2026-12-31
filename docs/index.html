@@ -114,6 +114,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('index.html',''
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><p><a class="anchor" id="md__r_e_a_d_m_e"></a></p>
+<p><a href="https://github.com/cnaustin/OfflineGPS-TrafficSIM-C/releases/tag/v1.0.0"><img src="https://img.shields.io/badge/release-v1.0.0-blue" alt="Release" class="inline"/></a> <a href="https://cnaustin.github.io/OfflineGPS-TrafficSIM-C/"><img src="https://img.shields.io/badge/C-C17%20%2B%20SDL2-00599C" alt="Language" class="inline"/></a> <img src="https://img.shields.io/badge/platform-Windows-0078D6" alt="Platform" class="inline"/></p>
 <p>A lightweight <b>Windows C17 + SDL2</b> offline GPS tracker, NMEA 0183 serial receiver, and route simulator. Renders offline SQLite <span class="tt">.mbtiles</span> street maps, GPX 1.1 route overlays, a live 2,048-point breadcrumb trail, and a real-time telemetry HUD in a <span class="tt">720x720</span> desktop window with zero internet dependency.</p>
 <h1 class="doxsection"><a class="anchor" id="autotoc_md1"></a>
 Screenshots</h1>
@@ -178,7 +179,21 @@ Project Structure</h1>
 <div class="line">+-- images/             # Application screenshots</div>
 <div class="line">\-- Makefile            # MSYS2 / GCC build configuration</div>
 </div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="autotoc_md9"></a>
-Build &amp; Run (Windows - MSYS2 UCRT64)</h1>
+Build &amp; Run (Windows)</h1>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md10"></a>
+Option 1: Download &amp; Run Prebuilt Windows ZIP (Recommended)</h2>
+<p>No compiler or MSYS2 installation is required?everything (<span class="tt">gps_tracker.exe</span>, SDL2/SQLite3 runtime DLLs, <span class="tt">data/map.mbtiles</span>, and <span class="tt">data/route.gpx</span>) is included in the release bundle:</p>
+<ol type="1">
+<li>Download <b><span class="tt">OfflineGPS-TrafficSIM-C-v1.0.0-win64.zip</span></b> from the <a href="https://github.com/cnaustin/OfflineGPS-TrafficSIM-C/releases/tag/v1.0.0">v1.0.0 GitHub Release</a>.</li>
+<li>Right-click the downloaded <span class="tt">.zip</span> file, choose <b>Extract All...</b>, and open the extracted folder.</li>
+<li>Double-click <b><span class="tt">gps_tracker.exe</span></b> (or run <span class="tt">.\gps_tracker.exe --port COM3</span> in PowerShell for a live USB GPS dongle).</li>
+</ol>
+<blockquote class="doxtable">
+<p><b>Why does Windows show a "Windows protected your PC" (SmartScreen) warning?</b> <br  />
+ Because <span class="tt">gps_tracker.exe</span> is a newly compiled open-source executable without a paid commercial Authenticode code-signing certificate, Windows Defender SmartScreen displays an <em>"Unknown publisher"</em> prompt on first launch. To run it, click <b>More info</b> and then click <b>Run anyway</b> (or right-click <span class="tt">gps_tracker.exe</span> ? <b>Properties</b> ? check <b>Unblock</b> ? <b>OK</b> before launching). </p>
+</blockquote>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md11"></a>
+Option 2: Build from Source (MSYS2 UCRT64)</h2>
 <ol type="1">
 <li><b>Install dependencies in MSYS2 UCRT64:</b> <div class="fragment"><div class="line">pacman -S --needed mingw-w64-ucrt-x86_64-gcc mingw-w64-ucrt-x86_64-SDL2 mingw-w64-ucrt-x86_64-SDL2_image mingw-w64-ucrt-x86_64-SDL2_ttf mingw-w64-ucrt-x86_64-sqlite3</div>
 </div><!-- fragment --></li>
@@ -191,7 +206,7 @@ Build &amp; Run (Windows - MSYS2 UCRT64)</h1>
 <div class="line">.\gps_tracker.exe --port COM3 --gpx data/route.gpx</div>
 </div><!-- fragment --></li>
 </ol>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md10"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md12"></a>
 Controls</h1>
 <table class="markdownTable">
 <tr class="markdownTableHead">
@@ -207,13 +222,13 @@ Controls</h1>
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyLeft"><b><span class="tt">Esc</span></b> or <b>Window Close (<span class="tt">X</span>)</b>  </td><td class="markdownTableBodyLeft">Exit application cleanly  </td></tr>
 </table>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md11"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md13"></a>
 Documentation &amp; Related Projects</h1>
 <ul>
 <li><b>Live C API Reference (Doxygen HTML):</b> <a href="https://cnaustin.github.io/OfflineGPS-TrafficSIM-C/">https://cnaustin.github.io/OfflineGPS-TrafficSIM-C/</a></li>
 <li><b>Python + Pygame Edition:</b> <a href="https://github.com/cnaustin/OfflineGPS-TrafficSIM-Python">OfflineGPS-TrafficSIM-Python</a></li>
 </ul>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md12"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md14"></a>
 Author</h1>
 <ul>
 <li><b>Christina Austin</b> (<span class="tt">cnaustin</span>) ? 12/31/2026 </li>
