@@ -34,22 +34,28 @@ A lightweight **Windows C17 + SDL2** offline GPS tracker, NMEA 0183 serial recei
 ## Project Structure
 
 ```text
-Offline GPS TrackerSim in C/
+OfflineGPS-TrafficSIM-C/
++-- data/
+|   +-- map.mbtiles     # Offline SQLite map tile database (gitignored)
+|   \-- route.gpx       # Default GPX course overlay
++-- docs/               # Static Doxygen HTML API documentation (GitHub Pages)
++-- images/             # Application screenshots
 +-- inc/
 |   +-- gps.h           # NMEA 0183 parser & route simulator declarations
 |   +-- gpx.h           # GPX 1.1 XML route loader declarations
 |   \-- map_tiles.h     # SQLite .mbtiles texture cache & renderer declarations
 +-- src/
-|   +-- main.c          # 720x720 SDL2 main loop, input handling, and HUD rendering
 |   +-- gps.c           # Windows COM port I/O, NMEA sentence parsing, and simulator math
 |   +-- gpx.c           # Lightweight GPX trackpoint/routepoint parser
+|   +-- main.c          # 720x720 SDL2 main loop, input handling, and HUD rendering
 |   \-- map_tiles.c     # Web Mercator projection, TMS Y-flip, and tile blitting
-+-- tools/              # Offline map tile fetcher and helper utilities
-+-- data/
-|   +-- map.mbtiles     # Offline SQLite map tile database (gitignored)
-|   \-- route.gpx       # Default GPX course overlay
-+-- images/             # Application screenshots
-\-- Makefile            # MSYS2 / GCC build configuration
++-- tools/
+|   \-- fetch_tiles.c   # Standalone offline map tile downloader (Z2-Z15)
++-- .gitignore          # Excludes compiled binaries, object files, and .mbtiles cache
++-- Doxyfile            # Doxygen HTML documentation configuration
++-- LICENSE             # MIT License
++-- Makefile            # MSYS2 / GCC build configuration
+\-- README.md           # Project overview, build instructions, and usage guide
 ```
 
 ## Build & Run (Windows)

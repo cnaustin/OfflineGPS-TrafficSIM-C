@@ -156,22 +156,28 @@ Features</h1>
 </ul>
 <h1 class="doxsection"><a class="anchor" id="autotoc_md7"></a>
 Project Structure</h1>
-<div class="fragment"><div class="line">Offline GPS TrackerSim in C/</div>
+<div class="fragment"><div class="line">OfflineGPS-TrafficSIM-C/</div>
+<div class="line">+-- data/</div>
+<div class="line">|   +-- map.mbtiles     # Offline SQLite map tile database (gitignored)</div>
+<div class="line">|   \-- route.gpx       # Default GPX course overlay</div>
+<div class="line">+-- docs/               # Static Doxygen HTML API documentation (GitHub Pages)</div>
+<div class="line">+-- images/             # Application screenshots</div>
 <div class="line">+-- inc/</div>
 <div class="line">|   +-- gps.h           # NMEA 0183 parser &amp; route simulator declarations</div>
 <div class="line">|   +-- gpx.h           # GPX 1.1 XML route loader declarations</div>
 <div class="line">|   \-- map_tiles.h     # SQLite .mbtiles texture cache &amp; renderer declarations</div>
 <div class="line">+-- src/</div>
-<div class="line">|   +-- main.c          # 720x720 SDL2 main loop, input handling, and HUD rendering</div>
 <div class="line">|   +-- gps.c           # Windows COM port I/O, NMEA sentence parsing, and simulator math</div>
 <div class="line">|   +-- gpx.c           # Lightweight GPX trackpoint/routepoint parser</div>
+<div class="line">|   +-- main.c          # 720x720 SDL2 main loop, input handling, and HUD rendering</div>
 <div class="line">|   \-- map_tiles.c     # Web Mercator projection, TMS Y-flip, and tile blitting</div>
-<div class="line">+-- tools/              # Offline map tile fetcher and helper utilities</div>
-<div class="line">+-- data/</div>
-<div class="line">|   +-- map.mbtiles     # Offline SQLite map tile database (gitignored)</div>
-<div class="line">|   \-- route.gpx       # Default GPX course overlay</div>
-<div class="line">+-- images/             # Application screenshots</div>
-<div class="line">\-- Makefile            # MSYS2 / GCC build configuration</div>
+<div class="line">+-- tools/</div>
+<div class="line">|   \-- fetch_tiles.c   # Standalone offline map tile downloader (Z2-Z15)</div>
+<div class="line">+-- .gitignore          # Excludes compiled binaries, object files, and .mbtiles cache</div>
+<div class="line">+-- Doxyfile            # Doxygen HTML documentation configuration</div>
+<div class="line">+-- LICENSE             # MIT License</div>
+<div class="line">+-- Makefile            # MSYS2 / GCC build configuration</div>
+<div class="line">\-- README.md           # Project overview, build instructions, and usage guide</div>
 </div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="autotoc_md8"></a>
 Build &amp; Run (Windows)</h1>
 <h2 class="doxsection"><a class="anchor" id="autotoc_md9"></a>
