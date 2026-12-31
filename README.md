@@ -82,6 +82,11 @@ Offline GPS TrackerSim in C/
 | **`C`** | Clear blue live breadcrumb trail |
 | **`Esc`** or **Window Close (`X`)** | Exit application cleanly |
 
+## Documentation & Related Projects
+
+* **Live C API Reference (Doxygen HTML):** [https://cnaustin.github.io/OfflineGPS-TrafficSIM-C/](https://cnaustin.github.io/OfflineGPS-TrafficSIM-C/)
+* **Python + Pygame Edition:** [OfflineGPS-TrafficSIM-Python](https://github.com/cnaustin/OfflineGPS-TrafficSIM-Python)
+
 ## Author
 
 * **Christina Austin** (`cnaustin`) ? 12/31/2026

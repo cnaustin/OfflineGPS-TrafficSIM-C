@@ -1,0 +1,8 @@
+var searchData=
+[
+  ['main_0',['main',['../main_8c.html#a0ddf1224851353fc92bfbff6f499fa97',1,'main(int argc, char *argv[]):&#160;main.c'],['../fetch__tiles_8c.html#a840291bc02cba5474a4cb46a9b9566fe',1,'main(void):&#160;fetch_tiles.c']]],
+  ['map_5fcleanup_1',['map_cleanup',['../map__tiles_8h.html#af5a23d795f73ec1e7b36f7f7e57ee76b',1,'map_cleanup(void):&#160;map_tiles.c'],['../map__tiles_8c.html#af5a23d795f73ec1e7b36f7f7e57ee76b',1,'map_cleanup(void):&#160;map_tiles.c']]],
+  ['map_5finit_2',['map_init',['../map__tiles_8h.html#a070513250113a58bd646d749caee2f8b',1,'map_init(SDL_Renderer *renderer, const char *mbtilesPath):&#160;map_tiles.c'],['../map__tiles_8c.html#a070513250113a58bd646d749caee2f8b',1,'map_init(SDL_Renderer *renderer, const char *mbtilesPath):&#160;map_tiles.c']]],
+  ['map_5frender_3',['map_render',['../map__tiles_8h.html#ad8e89a84c9fba9fafc39e43d9479ea45',1,'map_render(SDL_Renderer *renderer, double lat, double lon, int zoom, int viewW, int viewH):&#160;map_tiles.c'],['../map__tiles_8c.html#ad8e89a84c9fba9fafc39e43d9479ea45',1,'map_render(SDL_Renderer *renderer, double lat, double lon, int zoom, int viewW, int viewH):&#160;map_tiles.c']]],
+  ['map_5frender_5ftrail_4',['map_render_trail',['../map__tiles_8h.html#a4a66119f015844b93e7653ba0c80e881',1,'map_render_trail(SDL_Renderer *renderer, const GeoPoint *pts, int count, double centerLat, double centerLon, int zoom, int viewW, int viewH, SDL_Color color):&#160;map_tiles.c'],['../map__tiles_8c.html#a4a66119f015844b93e7653ba0c80e881',1,'map_render_trail(SDL_Renderer *renderer, const GeoPoint *pts, int count, double centerLat, double centerLon, int zoom, int viewW, int viewH, SDL_Color color):&#160;map_tiles.c']]]
+];

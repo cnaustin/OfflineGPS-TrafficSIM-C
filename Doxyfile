@@ -1,0 +1,17 @@
+PROJECT_NAME           = "OfflineGPS-TrafficSIM-C"
+PROJECT_BRIEF          = "Windows C17 + SDL2 Offline GPS Tracker & NMEA 0183 Simulator"
+OUTPUT_DIRECTORY       = docs
+HTML_OUTPUT            = .
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
+INPUT                  = inc src tools README.md
+USE_MDFILE_AS_MAINPAGE = README.md
+FILE_PATTERNS          = *.h *.c *.md
+RECURSIVE              = YES
+EXTRACT_ALL            = YES
+EXTRACT_STATIC         = YES
+OPTIMIZE_OUTPUT_FOR_C  = YES
+JAVADOC_AUTOBRIEF      = YES
+SOURCE_BROWSER         = YES
+GENERATE_TREEVIEW      = YES
+QUIET                  = YES
