@@ -1,4 +1,4 @@
-﻿# OfflineGPS-TrafficSIM-C
+# OfflineGPS-TrafficSIM-C
 
 [![Release](https://img.shields.io/badge/release-v1.0.0-blue)](https://github.com/cnaustin/OfflineGPS-TrafficSIM-C/releases/tag/v1.0.0) [![Language](https://img.shields.io/badge/C-C17%20%2B%20SDL2-00599C)](https://cnaustin.github.io/OfflineGPS-TrafficSIM-C/) [![Platform](https://img.shields.io/badge/platform-Windows-0078D6)](https://github.com/cnaustin/OfflineGPS-TrafficSIM-C#build--run-windows)
 
@@ -82,7 +82,7 @@ No compiler or MSYS2 installation is required - the release bundle includes two 
 2. **Compile and launch in PowerShell:**
    ```powershell
    gcc -Wall -Wextra -std=c17 -O2 -Iinc src/main.c src/gps.c src/map_tiles.c src/gpx.c -o gps_tracker.exe -lmingw32 -lSDL2main -lSDL2 -lSDL2_image -lSDL2_ttf -lsqlite3 -lm
-   gcc -Wall -Wextra -std=c17 -O2 -Iinc tools/fetch_tiles.c -o fetch_tiles.exe -lsqlite3 -lwinhttp -lm
+   gcc -Wall -Wextra -std=c17 -O2 -Iinc tools/fetch_tiles.c -o fetch_tiles.exe -lsqlite3 -lwininet -lm
 
    # Run built-in simulator mode
    .\gps_tracker.exe

@@ -202,7 +202,7 @@ Option 2: Build from Source (MSYS2 UCRT64)</h2>
 <li><b>Install dependencies in MSYS2 UCRT64:</b> <div class="fragment"><div class="line">pacman -S --needed mingw-w64-ucrt-x86_64-gcc mingw-w64-ucrt-x86_64-SDL2 mingw-w64-ucrt-x86_64-SDL2_image mingw-w64-ucrt-x86_64-SDL2_ttf mingw-w64-ucrt-x86_64-sqlite3</div>
 </div><!-- fragment --></li>
 <li><b>Compile and launch in PowerShell:</b> <div class="fragment"><div class="line">gcc -Wall -Wextra -std=c17 -O2 -Iinc src/main.c src/gps.c src/map_tiles.c src/gpx.c -o gps_tracker.exe -lmingw32 -lSDL2main -lSDL2 -lSDL2_image -lSDL2_ttf -lsqlite3 -lm</div>
-<div class="line">gcc -Wall -Wextra -std=c17 -O2 -Iinc tools/fetch_tiles.c -o fetch_tiles.exe -lsqlite3 -lwinhttp -lm</div>
+<div class="line">gcc -Wall -Wextra -std=c17 -O2 -Iinc tools/fetch_tiles.c -o fetch_tiles.exe -lsqlite3 -lwininet -lm</div>
 <div class="line"> </div>
 <div class="line"># Run built-in simulator mode</div>
 <div class="line">.\gps_tracker.exe</div>
