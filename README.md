@@ -1,4 +1,4 @@
-# OfflineGPS-TrafficSIM-C
+﻿# OfflineGPS-TrafficSIM-C
 
 A lightweight **Windows C17 + SDL2** offline GPS tracker, NMEA 0183 serial receiver, and route simulator. Renders offline SQLite `.mbtiles` street maps, GPX 1.1 route overlays, a live 2,048-point breadcrumb trail, and a real-time telemetry HUD in a `720?720` desktop window with zero internet dependency.
 
@@ -52,7 +52,7 @@ Offline GPS TrackerSim in C/
 ??? images/             # Application screenshots
 ```
 
-## Build & Run (Windows ? MSYS2 UCRT64)
+## Build & Run (Windows - MSYS2 UCRT64)
 
 1. **Install dependencies in MSYS2 UCRT64:**
    ```bash
