@@ -60,14 +60,17 @@ Offline GPS TrackerSim in C/
 
 ### Option 1: Download & Run Prebuilt Windows ZIP (Recommended)
 
-No compiler or MSYS2 installation is required - everything (`gps_tracker.exe`, SDL2/SQLite3 runtime DLLs, `data/map.mbtiles`, and `data/route.gpx`) is included in the release bundle:
+No compiler or MSYS2 installation is required - the release bundle includes two standalone Windows executables alongside the required SDL2/SQLite3 runtime DLLs, `data/map.mbtiles`, and `data/route.gpx`:
+
+* **`gps_tracker.exe` (Main GPS Tracker & Simulator App):** Launches the `720x720` offline map viewer, route simulator, and telemetry HUD. Double-click to run in simulator mode, or run `.\gps_tracker.exe --port COM3` in PowerShell for a live USB GPS dongle.
+* **`fetch_tiles.exe` (Offline Map Tile Downloader & Database Builder):** Console utility that connects to Esri ArcGIS Online World Street Map over the internet, creates or updates the SQLite `data/map.mbtiles` database, and populates a 4-tier zoom pyramid (`Z2-Z5` Global, `Z6-Z7` Continental US, `Z8-Z10` Arizona, and `Z11-Z15` Metro Phoenix) while automatically skipping any already-cached tiles. Run it only if you need to rebuild `data/map.mbtiles` from scratch or resume an interrupted download.
 
 1. Download **`OfflineGPS-TrafficSIM-C-v1.0.0-win64.zip`** from the [v1.0.0 GitHub Release](https://github.com/cnaustin/OfflineGPS-TrafficSIM-C/releases/tag/v1.0.0).
 2. Right-click the downloaded `.zip` file, choose **Extract All...**, and open the extracted folder.
-3. Double-click **`gps_tracker.exe`** (or run `.\gps_tracker.exe --port COM3` in PowerShell for a live USB GPS dongle).
+3. Double-click **`gps_tracker.exe`** to launch the tracker immediately.
 
 > **Why does Windows show a "Windows protected your PC" (SmartScreen) warning?**  
-> Because `gps_tracker.exe` is a newly compiled open-source executable without a paid commercial Authenticode code-signing certificate, Windows Defender SmartScreen displays an *"Unknown publisher"* prompt on first launch. To run it, click **More info** and then click **Run anyway** (or right-click `gps_tracker.exe` -> **Properties** -> check **Unblock** -> **OK** before launching).
+> Because `gps_tracker.exe` and `fetch_tiles.exe` are newly compiled open-source executables without a paid commercial Authenticode code-signing certificate, Windows Defender SmartScreen displays an *"Unknown publisher"* prompt on first launch. To run them, click **More info** and then click **Run anyway** (or right-click the `.exe` -> **Properties** -> check **Unblock** -> **OK** before launching).
 
 ### Option 2: Build from Source (MSYS2 UCRT64)
 
@@ -79,6 +82,7 @@ No compiler or MSYS2 installation is required - everything (`gps_tracker.exe`, S
 2. **Compile and launch in PowerShell:**
    ```powershell
    gcc -Wall -Wextra -std=c17 -O2 -Iinc src/main.c src/gps.c src/map_tiles.c src/gpx.c -o gps_tracker.exe -lmingw32 -lSDL2main -lSDL2 -lSDL2_image -lSDL2_ttf -lsqlite3 -lm
+   gcc -Wall -Wextra -std=c17 -O2 -Iinc tools/fetch_tiles.c -o fetch_tiles.exe -lsqlite3 -lwinhttp -lm
 
    # Run built-in simulator mode
    .\gps_tracker.exe

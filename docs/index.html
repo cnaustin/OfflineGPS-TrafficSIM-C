@@ -114,7 +114,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('index.html',''
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><p><a class="anchor" id="md__r_e_a_d_m_e"></a></p>
-<p><a href="https://github.com/cnaustin/OfflineGPS-TrafficSIM-C/releases/tag/v1.0.0"><img src="https://img.shields.io/badge/release-v1.0.0-blue" alt="Release" class="inline"/></a> <a href="https://cnaustin.github.io/OfflineGPS-TrafficSIM-C/"><img src="https://img.shields.io/badge/C-C17%20%2B%20SDL2-00599C" alt="Language" class="inline"/></a> <img src="https://img.shields.io/badge/platform-Windows-0078D6" alt="Platform" class="inline"/></p>
+<p><a href="https://github.com/cnaustin/OfflineGPS-TrafficSIM-C/releases/tag/v1.0.0"><img src="https://img.shields.io/badge/release-v1.0.0-blue" alt="Release" class="inline"/></a> <a href="https://cnaustin.github.io/OfflineGPS-TrafficSIM-C/"><img src="https://img.shields.io/badge/C-C17%20%2B%20SDL2-00599C" alt="Language" class="inline"/></a> <a href="https://github.com/cnaustin/OfflineGPS-TrafficSIM-C#build--run-windows"><img src="https://img.shields.io/badge/platform-Windows-0078D6" alt="Platform" class="inline"/></a></p>
 <p>A lightweight <b>Windows C17 + SDL2</b> offline GPS tracker, NMEA 0183 serial receiver, and route simulator. Renders offline SQLite <span class="tt">.mbtiles</span> street maps, GPX 1.1 route overlays, a live 2,048-point breadcrumb trail, and a real-time telemetry HUD in a <span class="tt">720x720</span> desktop window with zero internet dependency.</p>
 <h1 class="doxsection"><a class="anchor" id="autotoc_md1"></a>
 Screenshots</h1>
@@ -182,15 +182,19 @@ Project Structure</h1>
 Build &amp; Run (Windows)</h1>
 <h2 class="doxsection"><a class="anchor" id="autotoc_md10"></a>
 Option 1: Download &amp; Run Prebuilt Windows ZIP (Recommended)</h2>
-<p>No compiler or MSYS2 installation is required - everything (<span class="tt">gps_tracker.exe</span>, SDL2/SQLite3 runtime DLLs, <span class="tt">data/map.mbtiles</span>, and <span class="tt">data/route.gpx</span>) is included in the release bundle:</p>
+<p>No compiler or MSYS2 installation is required - the release bundle includes two standalone Windows executables alongside the required SDL2/SQLite3 runtime DLLs, <span class="tt">data/map.mbtiles</span>, and <span class="tt">data/route.gpx</span>:</p>
+<ul>
+<li><b><span class="tt">gps_tracker.exe</span> (Main GPS Tracker &amp; Simulator App):</b> Launches the <span class="tt">720x720</span> offline map viewer, route simulator, and telemetry HUD. Double-click to run in simulator mode, or run <span class="tt">.\gps_tracker.exe --port COM3</span> in PowerShell for a live USB GPS dongle.</li>
+<li><b><span class="tt">fetch_tiles.exe</span> (Offline Map Tile Downloader &amp; Database Builder):</b> Console utility that connects to Esri ArcGIS Online World Street Map over the internet, creates or updates the SQLite <span class="tt">data/map.mbtiles</span> database, and populates a 4-tier zoom pyramid (<span class="tt">Z2-Z5</span> Global, <span class="tt">Z6-Z7</span> Continental US, <span class="tt">Z8-Z10</span> Arizona, and <span class="tt">Z11-Z15</span> Metro Phoenix) while automatically skipping any already-cached tiles. Run it only if you need to rebuild <span class="tt">data/map.mbtiles</span> from scratch or resume an interrupted download.</li>
+</ul>
 <ol type="1">
 <li>Download <b><span class="tt">OfflineGPS-TrafficSIM-C-v1.0.0-win64.zip</span></b> from the <a href="https://github.com/cnaustin/OfflineGPS-TrafficSIM-C/releases/tag/v1.0.0">v1.0.0 GitHub Release</a>.</li>
 <li>Right-click the downloaded <span class="tt">.zip</span> file, choose <b>Extract All...</b>, and open the extracted folder.</li>
-<li>Double-click <b><span class="tt">gps_tracker.exe</span></b> (or run <span class="tt">.\gps_tracker.exe --port COM3</span> in PowerShell for a live USB GPS dongle).</li>
+<li>Double-click <b><span class="tt">gps_tracker.exe</span></b> to launch the tracker immediately.</li>
 </ol>
 <blockquote class="doxtable">
 <p><b>Why does Windows show a "Windows protected your PC" (SmartScreen) warning?</b> <br  />
- Because <span class="tt">gps_tracker.exe</span> is a newly compiled open-source executable without a paid commercial Authenticode code-signing certificate, Windows Defender SmartScreen displays an <em>"Unknown publisher"</em> prompt on first launch. To run it, click <b>More info</b> and then click <b>Run anyway</b> (or right-click <span class="tt">gps_tracker.exe</span> -&gt; <b>Properties</b> -&gt; check <b>Unblock</b> -&gt; <b>OK</b> before launching). </p>
+ Because <span class="tt">gps_tracker.exe</span> and <span class="tt">fetch_tiles.exe</span> are newly compiled open-source executables without a paid commercial Authenticode code-signing certificate, Windows Defender SmartScreen displays an <em>"Unknown publisher"</em> prompt on first launch. To run them, click <b>More info</b> and then click <b>Run anyway</b> (or right-click the <span class="tt">.exe</span> -&gt; <b>Properties</b> -&gt; check <b>Unblock</b> -&gt; <b>OK</b> before launching). </p>
 </blockquote>
 <h2 class="doxsection"><a class="anchor" id="autotoc_md11"></a>
 Option 2: Build from Source (MSYS2 UCRT64)</h2>
@@ -198,6 +202,7 @@ Option 2: Build from Source (MSYS2 UCRT64)</h2>
 <li><b>Install dependencies in MSYS2 UCRT64:</b> <div class="fragment"><div class="line">pacman -S --needed mingw-w64-ucrt-x86_64-gcc mingw-w64-ucrt-x86_64-SDL2 mingw-w64-ucrt-x86_64-SDL2_image mingw-w64-ucrt-x86_64-SDL2_ttf mingw-w64-ucrt-x86_64-sqlite3</div>
 </div><!-- fragment --></li>
 <li><b>Compile and launch in PowerShell:</b> <div class="fragment"><div class="line">gcc -Wall -Wextra -std=c17 -O2 -Iinc src/main.c src/gps.c src/map_tiles.c src/gpx.c -o gps_tracker.exe -lmingw32 -lSDL2main -lSDL2 -lSDL2_image -lSDL2_ttf -lsqlite3 -lm</div>
+<div class="line">gcc -Wall -Wextra -std=c17 -O2 -Iinc tools/fetch_tiles.c -o fetch_tiles.exe -lsqlite3 -lwinhttp -lm</div>
 <div class="line"> </div>
 <div class="line"># Run built-in simulator mode</div>
 <div class="line">.\gps_tracker.exe</div>
